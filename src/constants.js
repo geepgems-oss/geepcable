@@ -2,7 +2,7 @@ export const COMPANY = {
   name: "GEEP Cables",
   phone: "+91 98999 80415",
   whatsapp: "919899980415",
-  email: "info@geepcable.com",
+  email: "gpi@geepcable.in",
   address: "F-203 A, I.I.D Center RIICO Industrial Area, Khushkhera Dist. Alwar, Rajasthan, India - 301019",
 };
 
