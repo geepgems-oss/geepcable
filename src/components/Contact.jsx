@@ -44,7 +44,7 @@ export default function Contact({ formData, onFormChange, onSendWhatsApp }) {
               </div>
               <div>
                 <div style={{ fontSize: "11px", color: "#888", marginBottom: "4px" }}>{item.label}</div>
-                <div style={{ fontSize: "14px", color: "#ddd" }}>{item.value}</div>
+                <div style={{ fontSize: "14px", color: "#ddd" }}>{item.label === "Email" ? <a href={`mailto:${COMPANY.email}`} style={{ color: "inherit", textDecoration: "none" }}>{item.value}</a> : item.value}</div>
               </div>
             </div>
           ))}
