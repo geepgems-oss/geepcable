@@ -16,6 +16,7 @@ export default function Footer() {
           <div style={{ fontSize: "22px", fontWeight: 800, color: "#F59E0B", marginBottom: "6px" }}>GEEP CABLES</div>
           <div style={{ fontSize: "12px", color: "#555" }}>© 2024 GEEP Cables. All Rights Reserved.</div>
           <div style={{ fontSize: "12px", color: "#555", marginTop: "4px" }}>{COMPANY.address}</div>
+          <div style={{ fontSize: "12px", color: "#555", marginTop: "4px" }}><a href={`mailto:${COMPANY.email}`} style={{ color: "inherit", textDecoration: "none" }}>{COMPANY.email}</a></div>
         </div>
         <div style={{ display: "flex", gap: "10px" }}>
           {SOCIAL.map((s, i) => (
